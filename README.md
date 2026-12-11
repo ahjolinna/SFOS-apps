@@ -100,7 +100,7 @@ states, cheats, box art, and a client for a self-hosted RomM server with save sy
 - `harbour-ludus-cores` (required): the emulators for the classic systems. Install
   it together with `harbour-ludus`:
   ```
-  devel-su pkcon install-local harbour-ludus-0.6.4-1.aarch64.rpm harbour-ludus-cores-0.6.0-1.aarch64.rpm
+  devel-su pkcon install-local harbour-ludus-0.6.4-1.aarch64.rpm harbour-ludus-cores-0.6.4-1.aarch64.rpm
   ```
 - `harbour-ludus-psp` (optional): PlayStation Portable support (PPSSPP, GPU rendered).
 
