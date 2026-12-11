@@ -62,9 +62,10 @@ battery and memory while you play, with session reports afterwards. Game mode ca
 turn on Do Not Disturb, the silent profile, keep the screen on and lock brightness.
 - `harbour-arena-helper` (optional): CPU performance and battery-saver profiles
   during games. Runs a small root service.
-- `harbour-arena-hud` (optional, needs **Patchmanager**): an on-screen overlay with
+- `harbour-arena-hud` (optional): an on-screen overlay with
   FPS, CPU, GPU, temperature and battery over any app, Android games included.
-  Activate "Arena performance HUD" in Patchmanager afterwards.
+  Installing it adds the SailfishOS:Chum repository when that repository is missing
+  and installs Patchmanager from there. Activate "Arena performance HUD" afterwards.
 
 ### Binarius
 Translates as you type between text and binary, hexadecimal, octal and decimal codes,
@@ -99,7 +100,7 @@ states, cheats, box art, and a client for a self-hosted RomM server with save sy
 - `harbour-ludus-cores` (required): the emulators for the classic systems. Install
   it together with `harbour-ludus`:
   ```
-  devel-su pkcon install-local harbour-ludus-0.6.0-1.aarch64.rpm harbour-ludus-cores-0.6.0-1.aarch64.rpm
+  devel-su pkcon install-local harbour-ludus-0.6.4-1.aarch64.rpm harbour-ludus-cores-0.6.0-1.aarch64.rpm
   ```
 - `harbour-ludus-psp` (optional): PlayStation Portable support (PPSSPP, GPU rendered).
 
